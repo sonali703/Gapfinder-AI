@@ -1,56 +1,34 @@
-PS C:\Users\Giffty\OneDrive\Desktop\GapFinder AI> npm run dev
-npm : File C:\Program Files\nodejs\npm.ps1 cannot be loaded because running scripts is disabled on this 
-system. For more information, see about_Execution_Policies at 
-https:/go.microsoft.com/fwlink/?LinkID=135170.
-At line:1 char:1
-+ npm run dev
-+ ~~~
-    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
-    + FullyQualifiedErrorId : UnauthorizedAccess
-PS C:\Users\Giffty\npm installs
-npm : File C:\Program 
-Files\nodejs\npm.ps1 cannot 
-be loaded because running 
-scripts is disabled on this 
-system. For more information, 
-see about_Execution_Policies 
-at https:/go.microsoft.com/fwl
-ink/?LinkID=135170.
-At line:1 char:1
-+ npm install
-+ ~~~
-    + CategoryInfo          : 
-    SecurityError: (:) [], P  
-  SSecurityException
-    + FullyQualifiedErrorId : 
-    UnauthorizedAccess
-PS C:\Users\Giffty\OneDrive\Desktop\GapFinder AI> npm run dev
-npm : File C:\Program 
-Files\nodejs\npm.ps1 cannot 
-be loaded because running 
-scripts is disabled on this 
-system. For more information, 
-see about_Execution_Policies 
-at https:/go.microsoft.com/fwl
-ink/?LinkID=135170.
-At line:1 char:1
-+ npm run dev
-+ ~~~
-    + CategoryInfo          : 
-    SecurityError: (:) [], P  
-  SSecurityException
-    + FullyQualifiedErrorId : 
-    UnauthorizedAccess
-PS C:\Users\Giffty\OneDrive\Desktop\GapFinder AI> 
- *  History restored 
-
-PS C:\Users\Giffty\OneDrive\Desktop\GapFinder AI> npm install                                      
-npm : File C:\Program Files\nodejs\npm.ps1 cannot be loaded because running scripts is disabled on this 
-system. For more information, see about_Execution_Policies at 
-https:/go.microsoft.com/fwlink/?LinkID=135170.
-At line:1 char:1
-+ npm install
-+ ~~~
-    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
-    + FullyQualifiedErrorId : UnauthorizedAccess
-PS C:\Users\Giffty\OneDrive\Desktop\GapFinder AI> npm install
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}
